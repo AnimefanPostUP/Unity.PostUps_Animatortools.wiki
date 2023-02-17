@@ -2,11 +2,14 @@ Welcome to the PostUpsTools wiki!
 
 Current Toolfunctions:
 
-**ResetUI**: Function to Resolve UI Bugs that may currecntly Exist Fast Rendering: Increases UI Update Rate of Unity to make it Fluig (Uses Cooroutine Loop for Repaint(); calls)
+**ResetUI**: 
+Function to Resolve UI Bugs that may currecntly Exist Fast Rendering: Increases UI Update Rate of Unity to make it Fluig (Uses Cooroutine Loop for Repaint(); calls)
 
-**Choose Filedirectory**: Allows for Saving Animations into a Choosen Folder Path: has to be relative to the Project!
+**Choose Filedirectory**: 
+Allows for Saving Animations into a Choosen Folder Path: has to be relative to the Project!
 
-**Custom Filename_OPT**: Replaces the String for the Gameobjects Name to a Choosen one. Example: MyCube_On.anim Custom Filename: will show up when toggle is enabled
+**Custom Filename_OPT**: 
+Replaces the String for the Gameobjects Name to a Choosen one. Example: MyCube_On.anim Custom Filename: will show up when toggle is enabled
 
 **Controller Gameobject**: 
 Object that Holds the Controller, the Tool will work in this space! (Causes Errormessages (NullReference) can be ignored) **Target Object**: Object where Animations will be applied on
