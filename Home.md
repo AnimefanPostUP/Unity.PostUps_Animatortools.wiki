@@ -28,8 +28,11 @@ Uses RGB Values to create a Curve, the tool will be later modified so Parameter 
 **Animator Utils**: 
 **AddCondition**: Debugging Function
 
-**Rebind**: 
+**Rebind Destination**: 
 Will move the Destination of the current selected Transition to the next selected State.
+
+**Rebind Source**: 
+Will duplicate the Transition with the source State changed to the next selected State
 
 **Absolute Animations**: 
 Tools for Creating Constant animations for: All Transforms, Transforms Individually, Volume, Particle Emission, SelfActive
