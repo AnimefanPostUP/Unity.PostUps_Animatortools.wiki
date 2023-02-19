@@ -3,7 +3,7 @@ Welcome to the PostUpsTools wiki!
 Current Toolfunctions:
 
 **ResetUI**: 
-Function to Resolve UI Bugs that may currecntly Exist Fast Rendering: Increases UI Update Rate of Unity to make it Fluig (Uses Cooroutine Loop for Repaint(); calls)
+> Function to Resolve UI Bugs that may currecntly Exist Fast Rendering: Increases UI Update Rate of Unity to make it Fluig (Uses Cooroutine Loop for Repaint(); calls)
 
 **Choose Filedirectory**: 
 Allows for Saving Animations into a Choosen Folder Path: has to be relative to the Project!
