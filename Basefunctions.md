@@ -29,9 +29,11 @@ Welcome to the PostUpsTools wiki!
 
 
 
-![Transitiontool](https://user-images.githubusercontent.com/93488236/219905838-c059e404-a1bc-4b60-a222-21e915c36765.gif)
+
 
 ## Animator Tools
+
+![Transitiontool](https://user-images.githubusercontent.com/93488236/219905838-c059e404-a1bc-4b60-a222-21e915c36765.gif)
 
 **Rebind Destination**: 
 > Will move the Destination of the current selected Transition to the next selected State.
