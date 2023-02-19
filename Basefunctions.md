@@ -50,6 +50,8 @@ Welcome to the PostUpsTools wiki!
 **Transistion Utilitys**: 
 > Can copy Transitions of a Selected Transitions into a Cache where transistions and conditions can be edited, no need for switchting the window all the time
 
+## Copytool
+
 ![Copytool](https://user-images.githubusercontent.com/93488236/219905847-48b6781d-e72a-49fd-a9e7-9515c79bac03.gif)
 
 **Checkbox:** Only Selected will be Pasted Circle Button: 
