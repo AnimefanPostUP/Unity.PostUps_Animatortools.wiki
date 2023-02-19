@@ -6,60 +6,62 @@ Current Toolfunctions:
 > Function to Resolve UI Bugs that may currecntly Exist Fast Rendering: Increases UI Update Rate of Unity to make it Fluig (Uses Cooroutine Loop for Repaint(); calls)
 
 **Choose Filedirectory**: 
-Allows for Saving Animations into a Choosen Folder Path: has to be relative to the Project!
+> Allows for Saving Animations into a Choosen Folder Path: has to be relative to the Project!
 
 **Custom Filename_OPT**: 
-Replaces the String for the Gameobjects Name to a Choosen one. Example: MyCube_On.anim Custom Filename: will show up when toggle is enabled
+> Replaces the String for the Gameobjects Name to a Choosen one. Example: MyCube_On.anim Custom Filename: will show up when toggle is enabled
 
 **Controller Gameobject**: 
-Object that Holds the Controller, the Tool will work in this space! (Causes Errormessages (NullReference) can be ignored) **Target Object**: Object where Animations will be applied on
+> Object that Holds the Controller, the Tool will work in this space! (Causes Errormessages (NullReference) can be ignored) **Target Object**: Object where Animations will be applied on
 
 **Quick Animations**:
 
 ![Toggletool](https://user-images.githubusercontent.com/93488236/219905831-5e3f1d23-7fbe-4797-81aa-68c45b08acac.gif)
 
 **Create Toggle Animations**: 
-Will create on and off toggle animations and add them with a new parameter to the Animator
+> Will create on and off toggle animations and add them with a new parameter to the Animator
 
 **Create Linear Audio Volume**: 
-Creates Curve for Audio Volume that goes from 0 to 1
+> Creates Curve for Audio Volume that goes from 0 to 1
 
 **Create Hue Curve (Color+Emission)**: 
-Uses RGB Values to create a Curve, the tool will be later modified so Parameter Type can be pasted into it
+> Uses RGB Values to create a Curve, the tool will be later modified so Parameter Type can be pasted into it
 
 **Animator Utils**: 
 **AddCondition**: Debugging Function
 
-**Batchconnect Fan**: Connects all coming selected states with the current selected state
+**Batchconnect Fan**: 
+> Connects all coming selected states with the current selected state (Reverse Inverts the Transition Direction)
 
 ![Batchfan](https://user-images.githubusercontent.com/93488236/219905899-a3afbe25-548f-4605-a2fa-6bee4119d5af.gif)
 
 
-**Batchconnect Strip**: Connects all states the with lastes selected state
+**Batchconnect Strip**: 
+> Connects all states the with lastes selected state (Reverse Inverts the Transition Direction)
 
 ![Batchstrip](https://user-images.githubusercontent.com/93488236/219905904-3db15bb5-5f18-4100-aa27-eae5a1083f31.gif)
 
 
-(Functions like upcounting variables will be added when the tool is merges with the Custom Inspector that is in Developement)
+> (Functions like upcounting variables will be added when the tool is merges with the Custom Inspector that is in Developement)
 
 
 ![Transitiontool](https://user-images.githubusercontent.com/93488236/219905838-c059e404-a1bc-4b60-a222-21e915c36765.gif)
 
 
 **Rebind Destination**: 
-Will move the Destination of the current selected Transition to the next selected State.
+> Will move the Destination of the current selected Transition to the next selected State.
 
 **Rebind Source**: 
-Will duplicate the Transition with the source State changed to the next selected State
+> Will duplicate the Transition with the source State changed to the next selected State
 
 **Absolute Animations**: 
-Tools for Creating Constant animations for: All Transforms, Transforms Individually, Volume, Particle Emission, SelfActive
+> Tools for Creating Constant animations for: All Transforms, Transforms Individually, Volume, Particle Emission, SelfActive
 
 **Transitions Parser (Experimental)**: 
-Creates Transitions based on Text Input
+> Creates Transitions based on Text Input
 
 **Transistion Utilitys**: 
-Can copy Transitions of a Selected Transitions into a Cache where transistions and conditions can be edited, no need for switchting the window all the time
+> Can copy Transitions of a Selected Transitions into a Cache where transistions and conditions can be edited, no need for switchting the window all the time
 
 ![Copytool](https://user-images.githubusercontent.com/93488236/219905847-48b6781d-e72a-49fd-a9e7-9515c79bac03.gif)
 
