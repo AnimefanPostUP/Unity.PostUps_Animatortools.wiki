@@ -1,6 +1,6 @@
 Welcome to the PostUpsTools wiki!
 
-Current Toolfunctions:
+## Current Toolfunctions:
 
 **ResetUI**: 
 > Function to Resolve UI Bugs that may currecntly Exist Fast Rendering: Increases UI Update Rate of Unity to make it Fluig (Uses Cooroutine Loop for Repaint(); calls)
@@ -14,7 +14,7 @@ Current Toolfunctions:
 **Controller Gameobject**: 
 > Object that Holds the Controller, the Tool will work in this space! (Causes Errormessages (NullReference) can be ignored) **Target Object**: Object where Animations will be applied on
 
-**Quick Animations**:
+## Quick Animations:
 
 ![Toggletool](https://user-images.githubusercontent.com/93488236/219905831-5e3f1d23-7fbe-4797-81aa-68c45b08acac.gif)
 
@@ -27,32 +27,11 @@ Current Toolfunctions:
 **Create Hue Curve (Color+Emission)**: 
 > Uses RGB Values to create a Curve, the tool will be later modified so Parameter Type can be pasted into it
 
-**Animator Utils**: 
-**AddCondition**: Debugging Function
-
-**Important Notes for Batchconnecting**
-> Typing a number into the appering boxes when clicking Batchconnect, will increment the parameter threshhold  that they are attatched to
-so if a number 1 is added to the box, with each batchconnect the threshhold of the parameter will increase by the number
-
-> for booleans there will be a Checkbox, if checked, the boolean will flip to true/false with each batchconnection
-
-**Batchconnect Fan**: 
-> Connects all coming selected states with the current selected state (Reverse Inverts the Transition Direction)
-
-![Batchfan](https://user-images.githubusercontent.com/93488236/219905899-a3afbe25-548f-4605-a2fa-6bee4119d5af.gif)
-
-
-**Batchconnect Strip**: 
-> Connects all states the with lastes selected state (Reverse Inverts the Transition Direction)
-
-![Batchstrip](https://user-images.githubusercontent.com/93488236/219905904-3db15bb5-5f18-4100-aa27-eae5a1083f31.gif)
-
-
-> (Functions like upcounting variables will be added when the tool is merges with the Custom Inspector that is in Developement)
 
 
 ![Transitiontool](https://user-images.githubusercontent.com/93488236/219905838-c059e404-a1bc-4b60-a222-21e915c36765.gif)
 
+## Animator Tools
 
 **Rebind Destination**: 
 > Will move the Destination of the current selected Transition to the next selected State.
@@ -88,3 +67,25 @@ so if a number 1 is added to the box, with each batchconnect the threshhold of t
 
 **Overwrite All Transitions**: 
 > Will Overwrite the Transitions of the Currently Selected Transistion will all included that are under it with the Cached Transitions Will cause the UI to load a Moment, Click arround to fix issues
+
+**Important Notes for Batchconnecting**
+> Typing a number into the appering boxes when clicking Batchconnect, will increment the parameter threshhold  that they are attatched to
+so if a number 1 is added to the box, with each batchconnect the threshhold of the parameter will increase by the number
+
+> for booleans there will be a Checkbox, if checked, the boolean will flip to true/false with each batchconnection
+
+**Batchconnect Fan**: 
+> Connects all coming selected states with the current selected state (Reverse Inverts the Transition Direction)
+
+![Batchfan](https://user-images.githubusercontent.com/93488236/219905899-a3afbe25-548f-4605-a2fa-6bee4119d5af.gif)
+
+
+**Batchconnect Strip**: 
+> Connects all states the with lastes selected state (Reverse Inverts the Transition Direction)
+
+![Batchstrip](https://user-images.githubusercontent.com/93488236/219905904-3db15bb5-5f18-4100-aa27-eae5a1083f31.gif)
+
+
+> (Functions like upcounting variables will be added when the tool is merges with the Custom Inspector that is in Developement)
+
+
