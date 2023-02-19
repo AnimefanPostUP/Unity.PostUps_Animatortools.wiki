@@ -16,6 +16,8 @@ Object that Holds the Controller, the Tool will work in this space! (Causes Erro
 
 **Quick Animations**:
 
+![Toggletool](https://user-images.githubusercontent.com/93488236/219905831-5e3f1d23-7fbe-4797-81aa-68c45b08acac.gif)
+
 **Create Toggle Animations**: 
 Will create on and off toggle animations and add them with a new parameter to the Animator
 
@@ -27,6 +29,22 @@ Uses RGB Values to create a Curve, the tool will be later modified so Parameter 
 
 **Animator Utils**: 
 **AddCondition**: Debugging Function
+
+**Batchconnect Fan**: Connects all coming selected states with the current selected state
+
+![Batchfan](https://user-images.githubusercontent.com/93488236/219905899-a3afbe25-548f-4605-a2fa-6bee4119d5af.gif)
+
+
+**Batchconnect Strip**: Connects all states the with lastes selected state
+
+![Batchstrip](https://user-images.githubusercontent.com/93488236/219905904-3db15bb5-5f18-4100-aa27-eae5a1083f31.gif)
+
+
+(Functions like upcounting variables will be added when the tool is merges with the Custom Inspector that is in Developement)
+
+
+![Transitiontool](https://user-images.githubusercontent.com/93488236/219905838-c059e404-a1bc-4b60-a222-21e915c36765.gif)
+
 
 **Rebind Destination**: 
 Will move the Destination of the current selected Transition to the next selected State.
@@ -42,6 +60,8 @@ Creates Transitions based on Text Input
 
 **Transistion Utilitys**: 
 Can copy Transitions of a Selected Transitions into a Cache where transistions and conditions can be edited, no need for switchting the window all the time
+
+![Copytool](https://user-images.githubusercontent.com/93488236/219905847-48b6781d-e72a-49fd-a9e7-9515c79bac03.gif)
 
 **Checkbox:** Only Selected will be Pasted Circle Button: 
 Will Select the Transistion and Deselect all others Paste: Pastes the Transition on top of the Current Selection X: Deletes Transition from Cache
