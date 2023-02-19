@@ -30,6 +30,12 @@ Current Toolfunctions:
 **Animator Utils**: 
 **AddCondition**: Debugging Function
 
+**Important Notes for Batchconnecting**
+> Typing a number into the appering boxes when clicking Batchconnect, will increment the parameter threshhold  that they are attatched to
+so if a number 1 is added to the box, with each batchconnect the threshhold of the parameter will increase by the number
+
+> for booleans there will be a Checkbox, if checked, the boolean will flip to true/false with each batchconnection
+
 **Batchconnect Fan**: 
 > Connects all coming selected states with the current selected state (Reverse Inverts the Transition Direction)
 
@@ -66,19 +72,19 @@ Current Toolfunctions:
 ![Copytool](https://user-images.githubusercontent.com/93488236/219905847-48b6781d-e72a-49fd-a9e7-9515c79bac03.gif)
 
 **Checkbox:** Only Selected will be Pasted Circle Button: 
-Will Select the Transistion and Deselect all others Paste: Pastes the Transition on top of the Current Selection X: Deletes Transition from Cache
+> Will Select the Transistion and Deselect all others Paste: Pastes the Transition on top of the Current Selection X: Deletes Transition from Cache
 
 **Condition**: 
-First Button with Parameter: can be clicked for Larger parameter Selection Type: Shows which type the Parameter is Dropdown: Avaiable Modes for the Transition Dropdown/Textbow: Shows the Threshhold for the Transition and allows for Edit, either Int: 2 or float 5,2 X: Removes Conditions +: Adds Condition if no Parameters are existing a Dummy will be created
+> First Button with Parameter: can be clicked for Larger parameter Selection Type: Shows which type the Parameter is Dropdown: Avaiable Modes for the Transition Dropdown/Textbow: Shows the Threshhold for the Transition and allows for Edit, either Int: 2 or float 5,2 X: Removes Conditions +: Adds Condition if no Parameters are existing a Dummy will be created
 
 **Add Transitions**: 
-if no Parameters are existing a Dummy will be created
+> if no Parameters are existing a Dummy will be created
 
 **Copy All Transitions**: 
-Will Copy all Transitions
+> Will Copy all Transitions
 
 **Paste Selected Transistions**: 
-Will Paste all transitions with the Checkbox checked
+> Will Paste all transitions with the Checkbox checked
 
 **Overwrite All Transitions**: 
-Will Overwrite the Transitions of the Currently Selected Transistion will all included that are under it with the Cached Transitions Will cause the UI to load a Moment, Click arround to fix issues
+> Will Overwrite the Transitions of the Currently Selected Transistion will all included that are under it with the Cached Transitions Will cause the UI to load a Moment, Click arround to fix issues
