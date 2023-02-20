@@ -60,17 +60,23 @@ Welcome to the PostUpsTools wiki!
 **Condition**: 
 > First Button with Parameter: can be clicked for Larger parameter Selection Type: Shows which type the Parameter is Dropdown: Avaiable Modes for the Transition Dropdown/Textbow: Shows the Threshhold for the Transition and allows for Edit, either Int: 2 or float 5,2 X: Removes Conditions +: Adds Condition if no Parameters are existing a Dummy will be created
 
+**Add Selected as Reversed Transitions**: 
+> Will create the counterpart of the Selected Transitions, and Select those Exclusively
+
 **Add Transitions**: 
-> if no Parameters are existing a Dummy will be created
+> Will add a Transitions with a Condition, if no Parameters are existing a Dummy will be created
 
-**Copy All Transitions**: 
-> Will Copy all Transitions
+**Copy Overwrite**: 
+> Will Overwrite the Cached Transitions with the Selected one in the Animator
 
-**Paste Selected Transistions**: 
+**Paste Selected**: 
 > Will Paste all transitions with the Checkbox checked
 
-**Overwrite All Transitions**: 
+**Overwrite All**: 
 > Will Overwrite the Transitions of the Currently Selected Transistion will all included that are under it with the Cached Transitions Will cause the UI to load a Moment, Click arround to fix issues
+
+**Copy Add to Cache**: 
+> Copy the Selected Transition in the Animator and add them ontop of existing Transitions in the Cache
 
 **Important Notes for Batchconnecting**
 > Typing a number into the appering boxes when clicking Batchconnect, will increment the parameter threshhold  that they are attatched to
