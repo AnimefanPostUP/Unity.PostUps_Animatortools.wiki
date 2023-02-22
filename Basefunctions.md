@@ -89,8 +89,9 @@ so if a number 1 is added to the box, with each batchconnect the threshhold of t
   How to Use: 
   1. Select a Starting State
   2. Click the Batchconnect Fan/Reverse Button
-  3. Click on states that your want to connect to/from
-  4. Click Finish
+  3. Set the Iteration Settings
+  4. Click on states that your want to connect to/from
+  5. Click Finish
 
 ![Batchfan](https://user-images.githubusercontent.com/93488236/219905899-a3afbe25-548f-4605-a2fa-6bee4119d5af.gif)
 
@@ -100,8 +101,9 @@ so if a number 1 is added to the box, with each batchconnect the threshhold of t
   How to Use: 
   1. Select a Starting State
   2. Click the Batchconnect Strip/Reverse Button
-  3. Click on as many States as you want to connect
-  4. Click Finish
+  3. Set the Iteration Settings
+  4. Click on as many States as you want to connect
+  5. Click Finish
 
 ![Batchstrip](https://user-images.githubusercontent.com/93488236/219905904-3db15bb5-5f18-4100-aa27-eae5a1083f31.gif)
 
@@ -110,8 +112,9 @@ so if a number 1 is added to the box, with each batchconnect the threshhold of t
   How to Use: 
   1. Select a Starting State
   2. Click the Batch Net Button
-  3. Click through all additional States that should be connected
-  4. Click Finish
+  3. Set the Iteration Settings
+  4. Click through all additional States that should be connected
+  5. Click Finish
 
 ![batchconnect net](https://user-images.githubusercontent.com/93488236/220778089-ecc331ea-223c-45b0-b2e0-cc39c802b0c6.gif)
 
@@ -120,9 +123,10 @@ so if a number 1 is added to the box, with each batchconnect the threshhold of t
   How to Use: 
   1. Select a Starting State
   2. Click the Batch Matrix Button
-  3. Click through all additional States that should be part of the first Group
-  4. Click through all additional States that should be part of the second Group
-  4. Click Finish
+  3. Set the Iteration Settings
+  4. Click through all additional States that should be part of the first Group
+  5. Click through all additional States that should be part of the second Group
+  6. Click Finish
 
 ![batchconnectmatrix](https://user-images.githubusercontent.com/93488236/220778098-0c26f281-ca93-4e03-9ff4-2e503fa9ae65.gif)
 
