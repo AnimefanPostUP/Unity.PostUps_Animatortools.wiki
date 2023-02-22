@@ -86,15 +86,45 @@ so if a number 1 is added to the box, with each batchconnect the threshhold of t
 
 **Batchconnect Fan**: 
 > Connects all coming selected states with the current selected state (Reverse Inverts the Transition Direction)
+  How to Use: 
+  1. Select a Starting State
+  2. Click the Batchconnect Fan/Reverse Button
+  3. Click on states that your want to connect to/from
+  4. Click Finish
 
 ![Batchfan](https://user-images.githubusercontent.com/93488236/219905899-a3afbe25-548f-4605-a2fa-6bee4119d5af.gif)
 
 
 **Batchconnect Strip**: 
 > Connects all states the with lastes selected state (Reverse Inverts the Transition Direction)
+  How to Use: 
+  1. Select a Starting State
+  2. Click the Batchconnect Strip/Reverse Button
+  3. Click on as many States as you want to connect
+  4. Click Finish
 
 ![Batchstrip](https://user-images.githubusercontent.com/93488236/219905904-3db15bb5-5f18-4100-aa27-eae5a1083f31.gif)
 
+**Batchconnect Net**: 
+> Connects all States with all states based on their order you Selected them
+  How to Use: 
+  1. Select a Starting State
+  2. Click the Batch Net Button
+  3. Click through all additional States that should be connected
+  4. Click Finish
+
+![batchconnect net](https://user-images.githubusercontent.com/93488236/220778089-ecc331ea-223c-45b0-b2e0-cc39c802b0c6.gif)
+
+**Batchconnect Matrix**: 
+> Connects all States with all states based on their order you Selected them
+  How to Use: 
+  1. Select a Starting State
+  2. Click the Batch Matrix Button
+  3. Click through all additional States that should be part of the first Group
+  4. Click through all additional States that should be part of the second Group
+  4. Click Finish
+
+![batchconnectmatrix](https://user-images.githubusercontent.com/93488236/220778098-0c26f281-ca93-4e03-9ff4-2e503fa9ae65.gif)
 
 > (Functions like upcounting variables will be added when the tool is merges with the Custom Inspector that is in Developement)
 
